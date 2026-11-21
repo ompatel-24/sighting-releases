@@ -3,6 +3,18 @@
     <channel>
         <title>Sighting</title>
         <item>
+            <title>0.1.16</title>
+            <pubDate>Sat, 21 Nov 2026 14:52:24 -0500</pubDate>
+            <sparkle:fullReleaseNotesLink>https://github.com/ompatel-24/sighting-releases/releases/tag/v0.1.16</sparkle:fullReleaseNotesLink>
+            <sparkle:version>16</sparkle:version>
+            <sparkle:shortVersionString>0.1.16</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="plain-text"><![CDATA[- release
+]]></description>
+            <enclosure url="https://github.com/ompatel-24/sighting-releases/releases/download/v0.1.16/Sighting-0.1.16.zip" length="8811017" type="application/octet-stream" sparkle:edSignature="XT+rMTPCaTSD3AZI/+hv7kekO6ifaKOiXBl4BypANgblzBnl9vUCCnaxQNvGiqUYxAfIZ21ft/tAoYOaijSrBg=="/>
+        </item>
+        <item>
             <title>0.1.14</title>
             <pubDate>Wed, 04 Nov 2026 01:58:54 +0000</pubDate>
             <sparkle:fullReleaseNotesLink>https://github.com/ompatel-24/sighting-releases/releases/tag/v0.1.14</sparkle:fullReleaseNotesLink>
@@ -60,18 +72,6 @@
             <description sparkle:format="plain-text"><![CDATA[Lower CPU while agents work: marks rest off screen, console drags from header and rail
 ]]></description>
             <enclosure url="https://github.com/ompatel-24/sighting-releases/releases/download/v0.1.5/Sighting-0.1.5.zip" length="3790039" type="application/octet-stream" sparkle:edSignature="SjkoMDkP2ceeCj2TWiClLw4Y5shUrOY64oBThfLonWi8P+lONhqdtaUeUxFHUfL51+yaUO0gbc+1a8GWPEoqBQ=="/>
-        </item>
-        <item>
-            <title>0.1.4</title>
-            <pubDate>Fri, 23 Oct 2026 01:26:17 +0000</pubDate>
-            <sparkle:fullReleaseNotesLink>https://github.com/ompatel-24/sighting-releases/releases/tag/v0.1.4</sparkle:fullReleaseNotesLink>
-            <sparkle:version>4</sparkle:version>
-            <sparkle:shortVersionString>0.1.4</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="plain-text"><![CDATA[Keep the account session without Keychain password prompts
-]]></description>
-            <enclosure url="https://github.com/ompatel-24/sighting-releases/releases/download/v0.1.4/Sighting-0.1.4.zip" length="3773042" type="application/octet-stream" sparkle:edSignature="JW0bqyw+rltIqYz/zh3uCuAM42dVUHdTNogUT8eMVFCscghJQj2SCxQWEwy20PXt9rv9NUD++jCHjyO9+1OOBA=="/>
         </item>
     </channel>
 </rss>
