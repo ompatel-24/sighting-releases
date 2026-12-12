@@ -3,6 +3,65 @@
     <channel>
         <title>Sighting</title>
         <item>
+            <title>0.1.17</title>
+            <pubDate>Sat, 12 Dec 2026 17:25:44 -0500</pubDate>
+            <sparkle:fullReleaseNotesLink>https://github.com/ompatel-24/sighting-releases/releases/tag/v0.1.17</sparkle:fullReleaseNotesLink>
+            <sparkle:version>17</sparkle:version>
+            <sparkle:shortVersionString>0.1.17</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="plain-text"><![CDATA[- Clone the release outside $TMPDIR so the sandbox tests can run
+- Keep the Codex fake-CLI tests off the user's own Codex config
+- Billing: reversible pause of new checkouts and top-ups
+- Free BYO-provider Sighting with guided Claude Code and Codex setup
+- delegate hires a new agent when the user asked for one
+- A sandboxed Claude worker runs process-pool test suites through terminal_run
+- New projects start in Solo, in the app and from the command line
+- Claude workers run on the lean worker prompt by default
+- Say why an MCP server did not start under the worker sandbox
+- delegate runs a task on the model the lead justified, and says which model a reused worker runs on
+- sighting cost prices Codex turns as an estimate
+- Solo mode in the app: a per-project Team / Solo choice, and the thread follows it
+- sighting run --solo: one agent takes the task with no lead
+- Solo mode: the user's message goes straight to one worker, with no lead turn
+- Small by default: workers are hired on the small model unless the lead says why
+- Project MCP servers for workers
+- Worker access in settings and per project; terminal_run runs at the same level
+- Show an agent's full commands and tool output on demand
+- Project instructions for every agent; AGENTS.md where the CLI would not read it
+- First commit leaves out build output and likely secrets, and lists them
+- Review one task's changes when a branch holds several
+- Verify again on the merged result
+- Review: decision bar stays in view; notification opens the review
+- Budget cap, project and per-task cost, estimated cost for Codex
+- Settings for turn limits, verify time limit and the Codex config switch
+- A lean system prompt for Claude workers, behind a setting
+- Show Claude's reply as it streams
+- Workers run sandboxed by default, with full access and read-only as levels
+- sighting: open a pull request for a worker's branch
+- Add the sighting command line
+- Make three wall-clock tests deterministic
+- Fix the build on main: Verify calls the moved endTree
+- Send a turn's steps to the store together, once every two frames
+- Leaner team: one worker for small requests, fewer lead schemas, no recall on empty memory
+- Verify command: Sighting runs the project's check on a finished task itself
+- Review gate: a worker's changes merge only after you approve the diff
+- Start a reused worker's next task from the project's current commit
+- Commit only the agent's work: leave build output and likely secrets out
+- Limit the tool calls and time of one turn
+- End agent CLIs with Sighting and before a relaunch runs beside them
+- Keep the user's personal Codex config out of agent turns
+- End a turn on the CLI's result line, not on process exit
+- Keep transcripts in append-only files so a save writes only what is new
+- Draw a window of the thread so long transcripts stay fast
+- Let own-CLI projects run without a Sighting account
+- Make the lean lead and delegate the defaults
+- Update brand colors and enhance documentation for logo appearance
+- Refactor BrandMark and DotField for improved logo rendering and visual fidelity
+]]></description>
+            <enclosure url="https://github.com/ompatel-24/sighting-releases/releases/download/v0.1.17/Sighting-0.1.17.zip" length="9542467" type="application/octet-stream" sparkle:edSignature="yaSLDcx5SH75it2cJF3Qvd7AQCLMeRZpONsDs3pHFt5cHMOvRxiUDTqCxb+pZBeqfBcQB8gpqI/01FPEJ9WICA=="/>
+        </item>
+        <item>
             <title>0.1.16</title>
             <pubDate>Sat, 21 Nov 2026 14:52:24 -0500</pubDate>
             <sparkle:fullReleaseNotesLink>https://github.com/ompatel-24/sighting-releases/releases/tag/v0.1.16</sparkle:fullReleaseNotesLink>
@@ -60,18 +119,6 @@
             <description sparkle:format="plain-text"><![CDATA[Constellation plate: pluck a star, watch work travel down its line, and the team slowly orbits its lead
 ]]></description>
             <enclosure url="https://github.com/ompatel-24/sighting-releases/releases/download/v0.1.6/Sighting-0.1.6.zip" length="3840265" type="application/octet-stream" sparkle:edSignature="jiRYx4KuIneiWwzTG8/s/5wDiKEKFQyHiUBOraGXFdrcxs1wbFN2sT5XKOg3Koum2ROS6Uzywhg8FmlAyHLiAg=="/>
-        </item>
-        <item>
-            <title>0.1.5</title>
-            <pubDate>Fri, 23 Oct 2026 04:17:19 +0000</pubDate>
-            <sparkle:fullReleaseNotesLink>https://github.com/ompatel-24/sighting-releases/releases/tag/v0.1.5</sparkle:fullReleaseNotesLink>
-            <sparkle:version>5</sparkle:version>
-            <sparkle:shortVersionString>0.1.5</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="plain-text"><![CDATA[Lower CPU while agents work: marks rest off screen, console drags from header and rail
-]]></description>
-            <enclosure url="https://github.com/ompatel-24/sighting-releases/releases/download/v0.1.5/Sighting-0.1.5.zip" length="3790039" type="application/octet-stream" sparkle:edSignature="SjkoMDkP2ceeCj2TWiClLw4Y5shUrOY64oBThfLonWi8P+lONhqdtaUeUxFHUfL51+yaUO0gbc+1a8GWPEoqBQ=="/>
         </item>
     </channel>
 </rss>
